@@ -1,0 +1,5 @@
+Study,Target,Features,Evaluation,Key difference from this work
+Interpretable stacked ensemble (2025),4-class resolution-time bin,Not restricted to planning-time,80/20 stratified random split,No planning-time restriction; not cross-project LOPO
+Cross-project RF forecasting (2026),Mean-time-to-solve (continuous),Time-series history,"Cross-project, global model",No explicit planning-time-only feature constraint
+HeteroSP graph neural network (2022),Story points (different unit),Issue graph structure,Cross-project within repository,Different target unit and feature representation
+This study,Resolution days (regression) + S/M/L/XL (classification),Planning-time JIRA fields + text only,"LOPO-CV, 5 Apache Commons projects",—
